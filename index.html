@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Boring Game - Play & Earn</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- ADSTERAA / ADMAXIM HEADER ADS -->
+  <!-- ✅ Replace with your real AdSterra or AdMaxim script -->
+  <script>
+    // YOUR_ADSTERRA_CODE_HERE
+    // YOUR_ADMAXIM_CODE_HERE
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      background: #0f0f0f;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .ad-box {
+      width: 100%;
+      background: #111;
+      padding: 10px;
+      margin: 5px 0;
+    }
+
+    .game-box {
+      margin: 20px auto;
+      width: 90%;
+      max-width: 400px;
+      padding: 20px;
+      background: #1a1a1a;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background: lime;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    .floating-ad {
+      position: fixed;
+      right: 10px;
+      bottom: 10px;
+      width: 160px;
+      height: 300px;
+      background: black;
+      z-index: 999;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ✅ TOP AD -->
+  <div class="ad-box">
+    <!-- ADSTERAA / ADMAXIM TOP BANNER -->
+    <script>
+      // YOUR_ADSTERRA_TOP_AD_CODE
+    </script>
+  </div>
+
+  <!-- ✅ GAME AREA -->
+  <div class="game-box">
+    <h1>🔥 Ultra Boring Click Game 🔥</h1>
+    <p>Click the button forever. Nothing happens. That's the point.</p>
+
+    <h2 id="score">0</h2>
+    <button onclick="clickGame()">CLICK ME</button>
+  </div>
+
+  <!-- ✅ BOTTOM AD -->
+  <div class="ad-box">
+    <!-- ADSTERAA / ADMAXIM BOTTOM BANNER -->
+    <script>
+      // YOUR_ADSTERRA_BOTTOM_AD_CODE
+    </script>
+  </div>
+
+  <!-- ✅ FLOATING SIDE AD -->
+  <div class="floating-ad">
+    <!-- ADSTERAA / ADMAXIM POP / NATIVE AD -->
+    <script>
+      // YOUR_ADSTERRA_SIDE_AD_CODE
+    </script>
+  </div>
+
+  <script>
+    let score = 0;
+    function clickGame() {
+      score++;
+      document.getElementById("score").innerText = score;
+
+      if (score % 20 === 0) {
+        alert("Still boring... Keep clicking 😂");
+      }
+    }
+  </script>
+
+</body>
+</html>
